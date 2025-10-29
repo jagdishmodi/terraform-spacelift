@@ -1,5 +1,6 @@
 provider "aws" {
   # Configuration options
+  region = "us-east-1"
 }
 
 resource "aws_vpc" "main" {
